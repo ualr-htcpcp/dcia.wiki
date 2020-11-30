@@ -1,0 +1,1 @@
+Detail how our solution integrates with Sendgrid
