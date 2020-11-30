@@ -1,0 +1,1 @@
+Detail the stack we chose and its benefits
