@@ -1,0 +1,1 @@
+Detail the process of each basic flow (registration, log in, etc) 
