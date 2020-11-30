@@ -1,0 +1,1 @@
+Detail our authentication approach
