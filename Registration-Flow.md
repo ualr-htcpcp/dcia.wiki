@@ -1,0 +1,1 @@
+Detail the process of a user registering and having their request reviewed by an administrator
