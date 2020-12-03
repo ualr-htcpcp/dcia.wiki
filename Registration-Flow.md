@@ -1,5 +1,3 @@
-## Registration
-
 ### User registers
 * User visits register page, inputs credentials and submits.
 * Solution calls API and searches for existing registration requests. If found, the UI displays the error to the user.
