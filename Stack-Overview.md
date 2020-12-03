@@ -1,3 +1,13 @@
+## TL;DR
+
+- We are using NextJS and MongoDB for our stack. 
+- JavaScript across the whole stack: No "mental shifts" needed when switching between front-end, back-end, and database coding.
+- NextJS gives us the benefits of React on the front-end, with per-page choice on how to render. This means we can fine tune each page to make sure everything loads quickly.
+- NextJS packages everything nicely: one bundle to deploy to Heroku. No need to manage separate front-end and back-end server.
+
+
+## Longer Explanation
+
 We are using a modified version of the "MERN" stack:
 
 Typically: 
