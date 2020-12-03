@@ -1,1 +1,1 @@
-Detail our database approach
+Detail our database approach, including the data models and any special queries used to display this data
