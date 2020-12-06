@@ -1,4 +1,5 @@
 **Overview**
+* We are using the default Mongoose poolSize of 5 for maximum open sockets 
 * Our database technology that we are using is Mongodb
 * Mongoose is the api we are using to bind Monodb and Javascript
 * Mongodb Compass was used for local database hosting and Mongodb Atlas is our cloud database technology
